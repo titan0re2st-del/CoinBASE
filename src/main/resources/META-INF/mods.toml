@@ -1,0 +1,27 @@
+
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="coinbase"
+version="1.0.0"
+displayName="CoinBASE"
+authors="CoinBASE"
+description='''
+Adds Gold Coin, Iron Coin and Dollar.
+'''
+
+[[dependencies.coinbase]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.coinbase]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
